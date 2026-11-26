@@ -104,3 +104,4 @@
 ```
 
 **Link trò chuyện:**
+https://share.gemini.google/mmsr48TaqfgB
