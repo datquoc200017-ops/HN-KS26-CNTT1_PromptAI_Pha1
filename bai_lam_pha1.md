@@ -3,7 +3,7 @@
 - **Mã đề:** 07
 - **Họ tên:**Phạm Quốc Đạt
 - **Lớp:**CNTT1
-- **Link repository Pha1:**
+- **Link repository Pha1:** https://github.com/datquoc200017-ops/HN-KS26-CNTT1_PromptAI_Pha1/edit/main/bai_lam_pha1.md
 
 > Pha 1 (70 phút đầu, KHÔNG dùng AI). Viết xong, kéo thả file này vào repository Pha1 trước mốc giờ giám thị công bố.
 
